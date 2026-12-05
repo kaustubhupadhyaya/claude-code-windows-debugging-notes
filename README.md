@@ -1,4 +1,4 @@
-# Engineering notes
+# claude-code-windows-debugging-notes
 
 Field notes from debugging developer tooling on Windows. Each note records one failure: the symptom, the root cause, the patch or workaround, the versions tested, and the evidence that settled the conclusion.
 
